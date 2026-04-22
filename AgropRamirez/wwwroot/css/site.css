@@ -1,0 +1,586 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/*Arreglo plantilla*/
+/* Anular sticky-footer del template */
+body {
+    margin-bottom: 0 !important;
+}
+
+/* Por si tienes reglas antiguas para .footer */
+.footer {
+    position: static !important;
+    line-height: normal !important;
+}
+
+/* Si tu main tenía padding extra abajo */
+main[role="main"] {
+    padding-bottom: 0 !important;
+}
+
+
+/* ===== Estilo general de tablas en tarjetas ===== */
+.table-custom {
+    border-radius: 18px; /* Bordes redondeados externos */
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    font-size: 0.9rem; /* texto un poco más pequeño */
+}
+    /* Cabecera con esquinas superiores redondeadas */
+    .table-custom thead tr:first-child th:first-child {
+        border-top-left-radius: 18px;
+    }
+
+    .table-custom thead tr:first-child th:last-child {
+        border-top-right-radius: 18px;
+    }
+
+    /* Última fila con esquinas inferiores redondeadas */
+    .table-custom tbody tr:last-child td:first-child {
+        border-bottom-left-radius: 18px;
+    }
+
+    .table-custom tbody tr:last-child td:last-child {
+        border-bottom-right-radius: 18px;
+    }
+
+    /* Cabecera con fondo verde oscuro y letras blancas */
+    .table-custom thead {
+        background-color: #0F4229; /* Verde oscuro */
+        color: #fff;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    /* Filas intercaladas */
+    .table-custom tbody tr:nth-child(odd) {
+        background-color: #f1f8f4; /* Verde muy claro */
+    }
+
+    .table-custom tbody tr:nth-child(even) {
+        background-color: #e6f4ea; /* Verde claro */
+    }
+
+    /* Hover en las filas */
+    .table-custom tbody tr:hover {
+        background-color: #c8e6c9; /* Verde suave al pasar mouse */
+        transition: background-color 0.3s ease;
+    }
+
+    /* Bordes de la tabla */
+    .table-custom td,
+    .table-custom th {
+        border: 1px solid #c5e1a5; /* Verde clarito */
+        padding: 6px 10px; /* 👈 compacta filas (menos padding vertical) */
+        vertical-align: middle;
+    }
+        /* Íconos de encabezado */
+        .table-custom th i {
+            margin-right: 4px;
+            color: #aed581;
+        }
+
+    /* Botones más compactos */
+    .table-custom .btn {
+        margin: 1px;
+        padding: 3px 8px;
+        font-size: 0.8rem;
+    }
+/* ===== Fin de Estilo general de tablas en tarjetas ===== */
+
+/* ===== Botones acciones ===== */
+/* Avatar redondeado */
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%; /* 👈 hace la imagen circular */
+    border: 2px solid #ddd;
+}
+
+/* Botones de acción como iconos */
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    margin: 0 2px;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.2s;
+}
+
+    .btn-icon:hover {
+        transform: scale(1.1);
+    }
+
+/* Colores personalizados */
+.btn-edit {
+    background-color: #ff9900; /* Amarillo */
+}
+
+.btn-details {
+    background-color: #00cc99; /* Turquesa */
+}
+
+.btn-delete {
+    background-color: #9A6735; /* Marrón claro */
+}
+/* ===== fin Botones acciones ===== */
+
+/* ===== Estilos tarjetas crear, editar, detalles ... ===== */
+.custom-header {
+    /*background-color: #28a745;*/ /* Verde */
+    padding: 1rem;
+    border-radius: 0.5rem 0.5rem 0 0; /* Bordes superiores redondeados */
+    text-align: center;
+
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    /*color: white;*/
+}
+
+    .custom-header h4 {
+        color: #fff !important; /* Forzamos letras blancas */
+        font-weight: bold;
+        letter-spacing: 1px;
+        margin: 0;
+    }
+
+.custom-header i {
+    color: #fff;
+}
+
+/*edit*/
+.custom-header-edit {
+    background-color: #ffc107; /* Amarillo Bootstrap */
+    color: #fff;
+    padding: 1rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.custom-header-edit h4,
+.custom-header-edit i {
+    color: #fff !important; /* Letras e iconos blancos */
+}
+
+/*eliminar*/
+.custom-header-delete {
+    background-color: #dc3545; /* Rojo Bootstrap */
+    color: #fff;
+    padding: 1rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+    .custom-header-delete h4,
+    .custom-header-delete i {
+        color: #fff !important; /* Forzar letras e íconos blancos */
+    }
+
+/*detalles*/
+.custom-header-details {
+    background-color: #20c997; /* Turquesa Bootstrap */
+    color: #fff;
+    padding: 1rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+    .custom-header-details h4,
+    .custom-header-details i {
+        color: #fff !important;
+    }
+
+/*ver la imagen en la ficha de detalles*/
+.custom-header-details {
+    background: linear-gradient(135deg, #009688, #00796b);
+    color: white;
+}
+
+/* Imagen con efecto de zoom suave */
+.zoom-image {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+    .zoom-image:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+/* Mantener proporción entre texto e imagen solo en la vista de detalles */
+.detalles-promocion .col-md-7 p {
+    line-height: 1.6;
+}
+
+/* Ajuste del texto para mantener proporción */
+.fs-5 li {
+    line-height: 1.6;
+}
+
+/* Asegura que la imagen crezca visualmente con el contenido */
+@media (min-width: 992px) {
+    .zoom-image {
+        max-height: calc(1.5em * 8); /* crece según el tamaño de texto */
+    }
+}
+/*Fin ver la imagen en la ficha de detalles*/
+
+/*Ver el avatar en la fichas de detalles,edit y demas*/
+.zoom-avatar {
+    font-size: 8em; /* 🔹 hace que el tamaño crezca con el texto */
+    color: #2e7d32;
+    transition: transform 0.3s ease-in-out, text-shadow 0.3s;
+}
+
+    .zoom-avatar:hover {
+        transform: scale(1.08);
+        text-shadow: 0 4px 15px rgba(46, 125, 50, 0.6);
+    }
+
+.form-label {
+    font-weight: 600;
+}
+
+/*@media (min-width: 992px) {
+    .zoom-avatar {
+        font-size: calc(1.5em * 8);*/ /* crece proporcionalmente al texto */
+    /*}
+}*/
+
+/*Para edit color de avatar*/
+.zoom-avatar-edit {
+    font-size: 8em;
+    color: #ff9900;
+    transition: transform 0.3s ease-in-out, text-shadow 0.3s;
+}
+    .zoom-avatar-edit:hover {
+        transform: scale(1.08);
+        text-shadow: 0 4px 15px rgba(255, 153, 0, 0.6);
+    }
+
+/*@media (min-width: 992px) {
+    .zoom-avatar-edit {
+        font-size: calc(1.5em * 8);*/ /* crece proporcionalmente al texto */
+    /*}
+}*/
+
+/*Para delete color de avatar*/
+
+.zoom-avatar-delete {
+    font-size: 8em;
+    color: #dc3545;
+    transition: transform 0.3s ease-in-out, text-shadow 0.3s;
+}
+
+    .zoom-avatar-delete:hover {
+        transform: scale(1.08);
+        text-shadow: 0 4px 15px rgba(220, 53, 69, 0.6);
+    }
+
+/*Para detalles color de avatar*/
+.zoom-avatar-details {
+    font-size: 8em;
+    color: #20c997;
+    transition: transform 0.3s ease-in-out, text-shadow 0.3s;
+}
+
+    .zoom-avatar-details:hover {
+        transform: scale(1.08);
+        text-shadow: 0 4px 15px rgba(32, 201, 151, 0.6);
+    }
+
+    /*AVATAR DE PRODUCTO*/
+.zoom-avatar-product {
+    border: 3px solid #2e7d32;
+    border-radius: 12px;
+    background-color: #f8f9fa;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease-in-out, text-shadow 0.3s;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    color: #2e7d32;
+}
+
+    .zoom-avatar-product i {
+        font-size: 3rem; /* 🔹 tamaño equilibrado del caballo */
+    }
+
+    .zoom-avatar-product:hover {
+        transform: scale(1.05);
+        text-shadow: 0 4px 15px rgba(46, 125, 50, 0.6);
+    }
+
+/* Escala suave para pantallas grandes */
+@media (min-width: 992px) {
+    .zoom-avatar-product {
+        width: 230px;
+        height: 230px;
+    }
+
+        .zoom-avatar-product i {
+            font-size: 3.5rem; /* 🔹 ligeramente más grande en escritorio */
+        }
+}
+
+
+
+/*<!-- card de productos -->*/
+
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+/*Carrito contador*/
+/* Ajuste para el badge del carrito */
+#navbarNotificacionesContainer .badge,
+#cartCount {
+    transform: translate(-50%, 50%) !important; /* mueve hacia abajo */
+    font-size: 0.75rem; /* opcional: ajustar tamaño */
+    padding: 0.4em 0.5em; /* opcional: más uniforme */
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background-color: #ffc107 !important; /* igual al carrito (bg-warning) */
+    color: #0F4229 !important; /* texto oscuro */
+}
+
+/*Promocion ESTILO*/
+    
+/*Promocion total-detalles*/
+.card.bg-light {
+    border-left: 5px dashed #198754;
+    transition: all 0.2s ease-in-out;
+}
+
+    .card.bg-light:hover {
+        transform: scale(1.01);
+        box-shadow: 0 0 10px rgba(25, 135, 84, 0.3);
+    }
+
+/* 🔹 Imagen uniforme y clara */
+.promo-image-wrapper {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 0.5rem 0.5rem 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.promo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+}
+
+.promo-card:hover .promo-image {
+    transform: scale(1.05);
+}
+
+/* 🔹 Hover general */
+.promo-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/*Notificaciones no leidas*/
+.bg-light-danger {
+    background-color: #ffe6e6 !important;
+}
+
+    .bg-light-danger:hover {
+        background-color: #ffdcdc !important;
+    }
+
+/*Descargar cotización*/
+.btn-download {
+    color: #b81414;
+   
+}
+    .btn-download:hover {
+        color: #e61919;
+    }
+
+/*Nabvar*/
+
+.navbar .nav-link.dropdown-toggle {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.navbar .dropdown-menu {
+    max-width: 250px;
+    left: auto !important;
+    right: 0 !important;
+    overflow-wrap: break-word;
+    border-radius: 10px;
+    padding: 0.5rem;
+    animation: fadeDown 0.15s ease-out;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ============================
+   🎨 MODO DALTÓNICO
+   ============================ */
+html.modo-daltonico {
+    /* Aumentar saturación y contraste */
+    filter: saturate(140%) contrast(115%);
+}
+
+    /* Refuerza botones y textos */
+    html.modo-daltonico button,
+    html.modo-daltonico .btn {
+        border: 2px solid #000 !important;
+    }
+
+    /* Íconos más oscuros y fuertes */
+    html.modo-daltonico i {
+        filter: brightness(60%);
+    }
+
+    /* Bordes más visibles en tarjetas, dropdowns, inputs */
+    html.modo-daltonico .card,
+    html.modo-daltonico .dropdown-menu,
+    html.modo-daltonico .form-control {
+        border: 2px solid rgba(0,0,0,0.3) !important;
+    }
+
+    /* Notificaciones más marcadas */
+    html.modo-daltonico .badge {
+        outline: 2px solid #000 !important;
+    }
+
+
+
+
+
+
+/* ====== SWITCH MODERNO iOS STYLE ====== */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 24px;
+}
+
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #999;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        transition: .4s;
+        border-radius: 50%;
+    }
+
+/* Activado */
+.switch input:checked + .slider {
+    background-color: #06C167; /* verde accesible */
+}
+
+    .switch input:checked + .slider:before {
+        transform: translateX(24px);
+    }
+
+/* ====== TEXTO Y CONTENEDOR ====== */
+.modo-daltonico-switch {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+
+
+/* Eliminar el rectángulo enorme del control */
+.carousel-control-prev,
+.carousel-control-next {
+    /*background: none !important;
+    opacity: 1 !important;*/
+    /*width: auto !important;*/
+   /* height: auto !important;*/ /* 🔥 ESTO MATA EL RECTÁNGULO */
+    top: 80%;
+    transform: translateY(-200%);
+    padding: 0;
+}
+
+
+
+
+
+/* ============================
+   🎨FIN MODO DALTÓNICO
+   ============================ */
